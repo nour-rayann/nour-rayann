@@ -12,14 +12,14 @@ Computer & Systems Engineering student at Ain Shams University, Cairo. I'm inter
 
 **Projects I've worked on**
 
-- **[Egyptian Arabizi Consistency Benchmark](https://github.com/nour-rayann/egyptian-arabizi-consistency)** · my own study ([data on Hugging Face](https://huggingface.co/buckets/nour-rayann/qwen3-4b-egyptian-arabic-evaluation)): 100 support requests written four ways (English, Egyptian Arabic, Arabic + English, Arabizi), every answer checked by hand. Qwen3-4B's intent score drops from 1.95 to 0.69 (out of 2) in Arabizi, and rewriting the same words in Arabic script brings it back to 1.64. Qwen3-1.7B, Qwen3-8B and ALLaM-7B show the same gap; only Nile-Chat-4B, trained on Egyptian Arabic, closes it, but it answers English customers in Arabizi and refuses many of their requests
-- **[Daleel](https://github.com/daleel-platform/daleel-backend)** · graduation project with a team of six, supervised by Dr. Gamal A. Ebrahim: a mentor–mentee matching platform with a NestJS + PostgreSQL backend and a React frontend. My part is the system architecture and the AI matching engine.
-- **[Wuzzuf Big Data Analytics](https://github.com/KarimK-x/wuzzuf-bigdata-analytics)** · team project: scraping, cleaning and NLP analysis of job postings
+- **[Egyptian Arabizi Consistency Benchmark](https://github.com/nour-rayann/egyptian-arabizi-consistency)** · my own study ([data on Hugging Face](https://huggingface.co/buckets/nour-rayann/qwen3-4b-egyptian-arabic-evaluation)): 100 support requests written four ways (English, Egyptian Arabic, Egyptian Arabic + English, Arabizi), every answer checked by hand. Qwen3-4B's intent score drops from 1.95 to 0.69 (out of 2) in Arabizi, and rewriting the same words in Arabic script brings it back to 1.64. Qwen3-1.7B, Qwen3-8B and ALLaM-7B show the same gap; only Nile-Chat-4B, trained on Egyptian Arabic, closes it, but it answers English customers in Arabizi and refuses many of their requests.
+- **[Daleel](https://github.com/daleel-platform/daleel-backend)** · graduation project with a team of six, supervised by Dr. Gamal A. Ebrahim: a mentor–mentee matching platform with a NestJS + PostgreSQL backend and a React frontend. My part is the system architecture, the AI matching engine and the mentor onboarding flow.
+- **[Wuzzuf Big Data Analytics](https://github.com/KarimK-x/wuzzuf-bigdata-analytics)** · team project: scraping, cleaning and analysis of 585 Wuzzuf job postings, with a Streamlit dashboard
 - **[XML Editor & Social Network Analyzer](https://github.com/DSA-XML-Editor/xml_editor)** · team project in C++: XML validation, auto-fix, LZW compression and graph analysis, with a GUI
 - **[simple_shell](https://github.com/nour-rayann/simple_shell)** · a UNIX shell in C, written with a partner
 - **[GPS Campus Tracker](https://github.com/nour-rayann/Embedded-Project)** · team project in bare-metal C on a TM4C123 that parses live GPS and tells you which campus landmark you're nearest to
 - **[HCIA-AI](https://github.com/nour-rayann/HCIA-AI)** · comparing CNN and ANN architectures on MNIST (~99% accuracy), and KNN vs SVM for breast cancer diagnosis
 
-**Languages:** C, C++, Python, JavaScript, TypeScript
+**Languages:** C, C++, Python, JavaScript, TypeScript, SQL, C#, Java, Verilog, ARM assembly
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=0:1E4FA3,100:0A1F44&height=100&section=footer)
